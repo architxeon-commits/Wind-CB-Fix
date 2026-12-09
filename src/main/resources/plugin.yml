@@ -1,0 +1,4 @@
+name: WindFix26
+version: 1.0.0
+main: com.example.windfix.WindFixPlugin
+api-version: '26.3'
